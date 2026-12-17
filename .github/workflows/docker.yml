@@ -27,5 +27,5 @@ jobs:
           file: Dockerfile.site
           push: true
           tags: |
-            ${{ secrets.DOCKERHUB_USERNAME }}/study-blog:latest
-            ${{ secrets.DOCKERHUB_USERNAME }}/study-blog:${{ github.sha }}
+            ${{ secrets.DOCKERHUB_USERNAME }}/study-html:latest
+            ${{ secrets.DOCKERHUB_USERNAME }}/study-html:${{ github.sha }}
